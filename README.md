@@ -106,6 +106,11 @@ Issues and pull requests are welcome. Contributions that add a silent-zero trap 
 
 `index.html` is the project's landing page. To publish it, open **Settings → Pages**, choose **Deploy from a branch**, then branch `main` and folder `/ (root)`. It loads no external resources (`.nojekyll` makes Pages serve the files untouched).
 
+## More from commandctrl
+
+- [ADF](https://github.com/commandctrl/adf) - agentic defensive framework: detects AI offensive frameworks at work and notifies IR
+- [adf-honeypot](https://github.com/commandctrl/adf-honeypot) - passive decoy that wastes AI attackers' time and fingerprints them
+
 ## License
 
 [MIT](LICENSE)
